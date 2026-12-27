@@ -1,0 +1,232 @@
+[
+  {
+    "code": "D1",
+    "value": "Adalet",
+    "area": "Çatı",
+    "context": "120 kişilik üç grup için kaynak dağılımı",
+    "action": "Eşit pay ile ihtiyaca göre payı karşılaştır; ölçütünü savun.",
+    "status": "tasarım adayı; alt eylem kodu ve program eşleştirmesi açık",
+    "eylem_adaylari": [
+      "D1.2.7",
+      "D1.3.4"
+    ],
+    "kaynak": "https://tymm.meb.gov.tr/beceriler/erdem-deger-eylem-cercevesi/",
+    "uzman_onayi": null
+  },
+  {
+    "code": "D2",
+    "value": "Aile bütünlüğü",
+    "area": "Aile ve sosyal çevre",
+    "context": "Kurgusal aile için ortak zaman çizelgesi",
+    "action": "Çakışan zaman aralıklarını incele; farklı ihtiyaçları hesaba kat.",
+    "status": "tasarım adayı; alt eylem kodu ve program eşleştirmesi açık",
+    "eylem_adaylari": [],
+    "kaynak": "",
+    "uzman_onayi": null
+  },
+  {
+    "code": "D3",
+    "value": "Çalışkanlık",
+    "area": "İnsan",
+    "context": "Çokgen köşegenleri",
+    "action": "Araştırma planı kur; örnekleri sistematik kaydet ve genellemeni sınamaya çalış.",
+    "status": "tasarım adayı; alt eylem kodu ve program eşleştirmesi açık",
+    "eylem_adaylari": [
+      "D3.2.3",
+      "D3.2.6"
+    ],
+    "kaynak": "https://tymm.meb.gov.tr/beceriler/erdem-deger-eylem-cercevesi/",
+    "uzman_onayi": null
+  },
+  {
+    "code": "D4",
+    "value": "Dostluk",
+    "area": "Aile ve sosyal çevre",
+    "context": "İki farklı geometri çözümü",
+    "action": "Akranının gerekçesini yeniden ifade et; karşılıklı yardımın çözümü nasıl değiştirdiğini kaydet.",
+    "status": "tasarım adayı; alt eylem kodu ve program eşleştirmesi açık",
+    "eylem_adaylari": [],
+    "kaynak": "",
+    "uzman_onayi": null
+  },
+  {
+    "code": "D5",
+    "value": "Duyarlılık",
+    "area": "Fiziksel çevre",
+    "context": "Su tüketimi verileri",
+    "action": "Toplam ve kişi başı tüketimi karşılaştır; önerinin etkisini hesapla.",
+    "status": "tasarım adayı; alt eylem kodu ve program eşleştirmesi açık",
+    "eylem_adaylari": [],
+    "kaynak": "",
+    "uzman_onayi": null
+  },
+  {
+    "code": "D6",
+    "value": "Dürüstlük",
+    "area": "Aile ve sosyal çevre",
+    "context": "Eksik ve seçilmiş veriyle grafik",
+    "action": "Tüm veriyi göster; çıkarımın sınırını açıkla.",
+    "status": "tasarım adayı; alt eylem kodu ve program eşleştirmesi açık",
+    "eylem_adaylari": [],
+    "kaynak": "",
+    "uzman_onayi": null
+  },
+  {
+    "code": "D7",
+    "value": "Estetik",
+    "area": "Fiziksel çevre",
+    "context": "Simetri ve döşeme",
+    "action": "İki desen üret; simetri, boşluk ve malzeme ölçütlerini karşılaştır.",
+    "status": "tasarım adayı; alt eylem kodu ve program eşleştirmesi açık",
+    "eylem_adaylari": [],
+    "kaynak": "",
+    "uzman_onayi": null
+  },
+  {
+    "code": "D8",
+    "value": "Mahremiyet",
+    "area": "İnsan",
+    "context": "Küçük gruplarda veri yayımlama",
+    "action": "Kurgusal çapraz tabloyu birleştir; bilgi kaybı ve yeniden tanınma riskini tartış.",
+    "status": "tasarım adayı; alt eylem kodu ve program eşleştirmesi açık",
+    "eylem_adaylari": [],
+    "kaynak": "",
+    "uzman_onayi": null
+  },
+  {
+    "code": "D9",
+    "value": "Merhamet",
+    "area": "Fiziksel çevre",
+    "context": "Hayvan barınağı kapasitesi",
+    "action": "Kapasite ve bakım kısıtlarını birlikte modelle; karşılanmayan ihtiyaçları belirt.",
+    "status": "tasarım adayı; alt eylem kodu ve program eşleştirmesi açık",
+    "eylem_adaylari": [],
+    "kaynak": "",
+    "uzman_onayi": null
+  },
+  {
+    "code": "D10",
+    "value": "Mütevazılık",
+    "area": "İnsan",
+    "context": "Hatalı genelleme",
+    "action": "Karşı örnek sonrası iddianı düzelt; başkasının katkısını belirt.",
+    "status": "tasarım adayı; alt eylem kodu ve program eşleştirmesi açık",
+    "eylem_adaylari": [],
+    "kaynak": "",
+    "uzman_onayi": null
+  },
+  {
+    "code": "D11",
+    "value": "Özgürlük",
+    "area": "Aile ve sosyal çevre",
+    "context": "Ortak alan kullanım seçenekleri",
+    "action": "Uygun çözüm kümesini bul; bireysel seçim ile ortak kısıtları ayır.",
+    "status": "tasarım adayı; alt eylem kodu ve program eşleştirmesi açık",
+    "eylem_adaylari": [],
+    "kaynak": "",
+    "uzman_onayi": null
+  },
+  {
+    "code": "D12",
+    "value": "Sabır",
+    "area": "İnsan",
+    "context": "Yaklaşık kök bulma",
+    "action": "Hata sınırını belirle; ardışık yaklaşımları gerekçelendir.",
+    "status": "tasarım adayı; alt eylem kodu ve program eşleştirmesi açık",
+    "eylem_adaylari": [],
+    "kaynak": "",
+    "uzman_onayi": null
+  },
+  {
+    "code": "D13",
+    "value": "Sağlıklı yaşam",
+    "area": "İnsan",
+    "context": "Kurgusal hareket süresi verileri",
+    "action": "Dağılımları karşılaştır; veriden sağlık tanısı çıkarma.",
+    "status": "tasarım adayı; alt eylem kodu ve program eşleştirmesi açık",
+    "eylem_adaylari": [],
+    "kaynak": "",
+    "uzman_onayi": null
+  },
+  {
+    "code": "D14",
+    "value": "Saygı",
+    "area": "Çatı",
+    "context": "Geometrik iddiaların tartışılması",
+    "action": "Kişiyi değil iddiayı değerlendir; karşı görüşe matematiksel gerekçeyle cevap ver.",
+    "status": "tasarım adayı; alt eylem kodu ve program eşleştirmesi açık",
+    "eylem_adaylari": [],
+    "kaynak": "",
+    "uzman_onayi": null
+  },
+  {
+    "code": "D15",
+    "value": "Sevgi",
+    "area": "Aile ve sosyal çevre",
+    "context": "Ortak yeşil alan planı",
+    "action": "Farklı kullanıcı ihtiyaçlarına uygun alan seçenekleri oluştur.",
+    "status": "tasarım adayı; alt eylem kodu ve program eşleştirmesi açık",
+    "eylem_adaylari": [],
+    "kaynak": "",
+    "uzman_onayi": null
+  },
+  {
+    "code": "D16",
+    "value": "Sorumluluk",
+    "area": "Çatı",
+    "context": "Ortak ölçüm raporu",
+    "action": "Ölçüm belirsizliğini ve bireysel katkıyı kaydet; hatayı düzelt.",
+    "status": "tasarım adayı; alt eylem kodu ve program eşleştirmesi açık",
+    "eylem_adaylari": [
+      "D16.3.3"
+    ],
+    "kaynak": "https://tymm.meb.gov.tr/beceriler/erdem-deger-eylem-cercevesi/",
+    "uzman_onayi": null
+  },
+  {
+    "code": "D17",
+    "value": "Tasarruf",
+    "area": "İnsan",
+    "context": "Sabit alan için malzeme maliyeti",
+    "action": "Kısıtlar altında maliyeti karşılaştır; dayanıklılık koşulunu koru.",
+    "status": "tasarım adayı; alt eylem kodu ve program eşleştirmesi açık",
+    "eylem_adaylari": [
+      "D17.3.2"
+    ],
+    "kaynak": "https://tymm.meb.gov.tr/beceriler/erdem-deger-eylem-cercevesi/",
+    "uzman_onayi": null
+  },
+  {
+    "code": "D18",
+    "value": "Temizlik",
+    "area": "Fiziksel çevre",
+    "context": "Atık toplama planı",
+    "action": "Kurgusal atık miktarlarını ve kapasiteyi kullanarak plan oluştur.",
+    "status": "tasarım adayı; alt eylem kodu ve program eşleştirmesi açık",
+    "eylem_adaylari": [],
+    "kaynak": "",
+    "uzman_onayi": null
+  },
+  {
+    "code": "D19",
+    "value": "Vatanseverlik",
+    "area": "Aile ve sosyal çevre",
+    "context": "Kültürel miras için ölçekli plan",
+    "action": "Koruma alanı ve ziyaretçi kapasitesi arasında gerekçeli öneri geliştir.",
+    "status": "tasarım adayı; alt eylem kodu ve program eşleştirmesi açık",
+    "eylem_adaylari": [],
+    "kaynak": "",
+    "uzman_onayi": null
+  },
+  {
+    "code": "D20",
+    "value": "Yardımseverlik",
+    "area": "Aile ve sosyal çevre",
+    "context": "Destek paketlerinin dağıtımı",
+    "action": "İhtiyaç ve kapasiteye göre seçenekleri karşılaştır; karşılanmayan talebi hesapla.",
+    "status": "tasarım adayı; alt eylem kodu ve program eşleştirmesi açık",
+    "eylem_adaylari": [],
+    "kaynak": "",
+    "uzman_onayi": null
+  }
+]

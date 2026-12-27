@@ -1,0 +1,96 @@
+﻿gorev,aday,bilesen_sayisi,onceki_sayi,durum,sha256
+MBA-01,MAT.10.4.6,10,10,Metin çıkarıldı; analitik inceleme açık,1ce2fafb7235efd4acdd05b9cfff8a9eba2ad473c314f92ae72b3492dff36094
+MBA-02,MAT.11.2.2,2,2,Metin çıkarıldı; analitik inceleme açık,6f14aa439674c90a89b9e466a5c37c15779575540b9ad87bffbfd9c7409db60f
+MBA-03,MAT.11.2.4,5,5,Metin çıkarıldı; analitik inceleme açık,2390269927bce0090776cefa8dd1c9593e4661f1bd8700726e7f262c5b503b67
+MBA-04,MAT.10.4.6,10,10,Metin çıkarıldı; analitik inceleme açık,62fd4c6968c64c59593eeb50326d115a1e23c309124c3f4b9d65acdd2584a18b
+MBA-05,MAT.9.2.3,10,10,Metin çıkarıldı; analitik inceleme açık,bc1bab8fec214733f2cb485bc13847d1da21b2711f2b035bf63b1928ed75c5e6
+MBA-06,MAT.10.3.2,7,7,Metin çıkarıldı; analitik inceleme açık,a0bba8f0f291f86c5150aea843514649be18b0c8eefca28aba2806966fc7a97a
+MBA-07,MAT.9.2.3,10,10,Metin çıkarıldı; analitik inceleme açık,cbe2e33aa95e8911ca1e11b61bf3efe51c5c0ef45d24d2a4f3242c76fb9e4e9b
+MBA-08,MAT.11.3.7,11,0,Metin çıkarıldı; analitik inceleme açık,ebd55d7277cd5d13dad3e69ade53bdd754b1f38daaa9d6152a46ca0b10247ecb
+MBA-09,MAT.9.4.1,5,0,Metin çıkarıldı; analitik inceleme açık,cd426d98475cb6cd321d3ddcab9a73101ffea6c7e0259a2a160b9a7f087de51a
+MBA-10,MAT.10.7.1,5,0,Metin çıkarıldı; analitik inceleme açık,d634c896bcb17185857497d7646d04845e81234070276f3e955e44051c2b2b67
+MBA-11,MAT.10.2.1,8,0,Metin çıkarıldı; analitik inceleme açık,d1b8aca192d2be78777edc0ee8d22c4e4d225b4b68d3ae6371dd2a0113b66db7
+MBA-12,MAT.10.2.1,8,0,Metin çıkarıldı; analitik inceleme açık,4d14551277048bf55627c9653b33bbf4ab344e1a2c56ba1907d947e9f02ff941
+MBA-13,MAT.11.2.2,2,2,Metin çıkarıldı; analitik inceleme açık,8512eda917b793e44842144fba8845bcf3fe2c6ab9889a24b48ed57ae5eaddc5
+MBA-14,MAT.9.7.1; MAT.9.7.2,6,3,Metin çıkarıldı; analitik inceleme açık,a36881bbbdb9452a4519c2fd56e77b1db5dac523f63bf901394e7d112d28c4db
+MBA-15,MAT.9.5.1,10,0,Metin çıkarıldı; analitik inceleme açık,c6f99d5d254862bac39bd665c2dd30b93f9c1741334398cf2db7ab411a69231f
+BTG-01,MAT.9.2.3,10,10,Metin çıkarıldı; analitik inceleme açık,62adcb6302a35c4dab94062fd6a67246e21d69dca27859e4680c9b9e6b8f6dcd
+BTG-02,MAT.10.2.1,8,0,Metin çıkarıldı; analitik inceleme açık,85981c641a4525c04b41b16f9833c7e9ee0921bb28f011fd1ad51bda53f920e3
+BTG-03,MAT.10.4.6,10,10,Metin çıkarıldı; analitik inceleme açık,06c53b09e910eec4003f7918116ce5548dd2d8c0dddc811007ebf685bbf45a83
+BTG-04,MAT.9.7.1; MAT.9.7.2,6,3,Metin çıkarıldı; analitik inceleme açık,d899b66ab6a4536816e7a4777e17038dce49ab21406f6ef801842345e87bce6d
+DEG-01,MAT.9.2.3,10,10,Metin çıkarıldı; analitik inceleme açık,ce1269508e87c549c3dbe97edfd4653241a57d8a689d2cbcd0467fbac1153534
+DEG-02,MAT.9.1.2,3,3,Metin çıkarıldı; analitik inceleme açık,8b61cf1fb648bdaf8ebd6d9a9427b27e2121dcc7959e6fe3d331128587cafaea
+DEG-03,MAT.11.2.4,5,5,Metin çıkarıldı; analitik inceleme açık,59230d6d3e0c374cb823a9df111003e7cedbeec24851d4df090f050a5d44cb7d
+DEG-04,MAT.9.2.3,10,10,Metin çıkarıldı; analitik inceleme açık,d6c348b7f8e3d13d9de42db392230431da6f021869474c3581322e51f1b1e7ed
+DEG-05,MAT.9.2.3,10,10,Metin çıkarıldı; analitik inceleme açık,1e72275b96cbcff7c421c07d1c08adfd331699b524f289637af17d990670bc06
+DEG-06,MAT.9.6.2,3,3,Metin çıkarıldı; analitik inceleme açık,1e5cc3cf42bafd5da61b4556b4c6ef5e40b4906a4d5a166d5e7e7a183ea43bf1
+DEG-07,MAT.9.4.1,5,0,Metin çıkarıldı; analitik inceleme açık,4743377ca5a4e7ed358f8bf1271f997f663d920bd3377ab3236428bde91a1837
+DEG-08,MAT.10.2.1,8,0,Metin çıkarıldı; analitik inceleme açık,484ea462cd92b46256704377f459c17d62b50e73f0ba39262fc7438492612c55
+DEG-09,MAT.9.2.3,10,10,Metin çıkarıldı; analitik inceleme açık,aabce71122190a1305ca9671f13657b3ce5be390a8e9c1df95737399cdee04c5
+DEG-10,MAT.9.5.2,2,2,Metin çıkarıldı; analitik inceleme açık,d1fbff63b7d2ca9bbd0409d672472ba7e60e59f44ab7d2d7f0c97d68cab7a1fd
+DEG-11,MAT.9.2.3,10,10,Metin çıkarıldı; analitik inceleme açık,b9820e659a8467b9b837d72161792e1b0089c275d025ad831463e05b3e05583a
+DEG-12,MAT.9.5.1,10,0,Metin çıkarıldı; analitik inceleme açık,bd0a5fa6a187853f0eb11e884a1cc8e6a570984a14e4c01147fb0a970b2604c2
+DEG-13,MAT.9.2.3,10,10,Metin çıkarıldı; analitik inceleme açık,466bc30d383834d89eea343792a712e730f51681644acf25c5add796c9f123ef
+DEG-14,MAT.10.3.1,5,0,Metin çıkarıldı; analitik inceleme açık,1f3a9f21aba2dc781c934e7a1706244e56cb1ae45f940a648e4a784f505988df
+DEG-15,MAT.9.2.3,10,10,Metin çıkarıldı; analitik inceleme açık,69362433db734481682f01d9c5d32ea8f0504a77bc16b7dc874ed960954ff0d2
+DEG-16,,0,0,Açık,e379331e9cae393a787b30870bb10ebf8122fc043b6346850961759dc4d417d3
+DEG-17,MAT.9.2.3,10,10,Metin çıkarıldı; analitik inceleme açık,43f1c15681031e092ace7bdbc983dab42d8f62b78b3832db77f54b0ec28d38d6
+DEG-18,MAT.9.2.3,10,10,Metin çıkarıldı; analitik inceleme açık,1c00c22a3f345599302fd11d43f6297b82ccc353e788990a93ae3d9b4da41e5c
+DEG-19,MAT.9.4.5,10,10,Metin çıkarıldı; analitik inceleme açık,4341475ae002e973a20b3b2f361389436be3fd7cac449e6500873c98799daa59
+DEG-20,MAT.9.2.3,10,10,Metin çıkarıldı; analitik inceleme açık,ba8761a8708d56c0b6b6157818a90b2075c200928542c68ea0bbe5bdf72beb71
+EGT-01,MAT.10.4.6,10,10,Metin çıkarıldı; analitik inceleme açık,599676d8ef6ad6d1260e8837eaddfff2d2e8bff47baa9fa05ed33293006f742e
+EGT-02,MAT.9.2.3,10,10,Metin çıkarıldı; analitik inceleme açık,31e058552018cb4f18009dd569f49725cfd2f33996b27e5ef2d4b5cc14df5ca4
+EGT-03,MAT.10.4.6,10,10,Metin çıkarıldı; analitik inceleme açık,0347d75a307820ca57fadb3bbc7cdd747661fcd4b5884c97614490916805cbf5
+EGT-04,MAT.9.2.3,10,10,Metin çıkarıldı; analitik inceleme açık,65c66a0c901d39e5347233a9a9518832a6a66b4ed8c986f8bb7cbd1ab3576a1c
+EGT-05,MAT.11.2.4,5,5,Metin çıkarıldı; analitik inceleme açık,475fcdcb6f5e9f4a7512adb68e050cffb86be96b2df67afedd7b4c0ed08547f9
+EGT-06,MAT.9.2.3,10,0,Metin çıkarıldı; analitik inceleme açık,b8b3cfcb9fe5ed2b757a2befa98561a0339d99b68e54b3860c2b302848072070
+EGT-07,MAT.9.2.1,11,0,Metin çıkarıldı; analitik inceleme açık,2db6e5e9fabcea92d67bcd203ac8ac069710a54f80097b8f2a435791b91b51b9
+EGT-08,MAT.9.6.1,8,0,Metin çıkarıldı; analitik inceleme açık,b73ea926abea715c247b993c20c35db933a282cb5a9409fef809253b62625664
+EGT-09,MAT.10.4.6,10,10,Metin çıkarıldı; analitik inceleme açık,f6c349bdf160c9334ef4073d123891f4127dedcffe3f5dc6fedeb2a213bbb83e
+EGT-10,MAT.11.2.2,2,0,Metin çıkarıldı; analitik inceleme açık,eb4e29c75a215e2fab02737212fbdafbac40aafeae323555560d66017b6a0d6a
+EGT-11,MAT.9.5.1,10,0,Metin çıkarıldı; analitik inceleme açık,f1583bf01d52844bbff6ad1538a58a34986846845fb085c7a7f6d6fe1bf0ca58
+EGT-12,MAT.9.1.4,3,3,Metin çıkarıldı; analitik inceleme açık,e93a35ac37975804baa5d243c1a27b34c3d16489f930282f4f4e4899614f53e3
+EGT-13,MAT.10.4.6,10,10,Metin çıkarıldı; analitik inceleme açık,b5b3ac188ceeddd81894c3945de671b17bd97dace275f98a51544cc29a81be38
+EGT-14,MAT.11.2.5,10,10,Metin çıkarıldı; analitik inceleme açık,e2606428e42702e382221219677964c6a1f4844460665c522191c2fefb39dbec
+EGT-15,MAT.9.6.2,3,3,Metin çıkarıldı; analitik inceleme açık,7febd9ce53e4afe45fc04eaebe2dda75a5a576a4f342abf11ccf86af3588e55f
+EGT-16,MAT.10.4.6,10,10,Metin çıkarıldı; analitik inceleme açık,25f169a5226720e1346581c290bca2533c04a29085675d4ba7e11c3f76d73fb5
+EGT-17,MAT.10.4.6,10,10,Metin çıkarıldı; analitik inceleme açık,c9ac2cd42061fc923e0e5042730e22389fff82b0224089ed0ec886da42494cb9
+EGT-18,MAT.10.3.2,7,7,Metin çıkarıldı; analitik inceleme açık,eb5777b3bd3036992439518eee76551bd8746ca3a24c58fce543f9834a8d0480
+EGT-19,MAT.9.2.1,11,0,Metin çıkarıldı; analitik inceleme açık,accb0ddd84450d7cbd6dba2270b60d5e53bc926d817acaa53deb9fbf9c851604
+EGT-20,MAT.9.1.4,3,3,Metin çıkarıldı; analitik inceleme açık,7dc164feeb255efebed60d9aeed7d170f8b6be6534fe5db36fbcbf7c6aa42f5a
+EGT-21,MAT.9.6.2,3,3,Metin çıkarıldı; analitik inceleme açık,d90491966023b1548c87bb55b42bfd5ed517de8633c3e1de5e3e55edabbf39f0
+PGKT-018,MAT.9.5.1,10,0,Metin çıkarıldı; analitik inceleme açık,f594f05414d57f2401cf72600f7c4d337dc074079690485243be52c13bdcc0ad
+PGKT-019,MAT.11.2.2,2,2,Metin çıkarıldı; analitik inceleme açık,ddcc1f01893c77bf27316af44e425ea994f86020112ba9e017bf25ff26adb246
+PGKT-020,MAT.9.2.3,10,10,Metin çıkarıldı; analitik inceleme açık,bb66a16bf9b9977069c3275cac8258f5c7e3beb38e0f5ce9b24f69e998395a51
+PGKT-021,MAT.10.1.3,5,5,Metin çıkarıldı; analitik inceleme açık,98bde75ac5273614ee7f1451371d65bccdcbd2e7776e77822b22069bad4b2276
+PGKT-022,MAT.10.3.3,7,7,Metin çıkarıldı; analitik inceleme açık,61dfcf4f093c55b0e672f914d69a2032335ea9bea6803fc9b1d0e41758dddf99
+PGKT-023,MAT.11.2.4,5,5,Metin çıkarıldı; analitik inceleme açık,0ffa27e5321f14be9c6d6ca0cfa9eccad0e9911864915e84005b115a060bb791
+PGKT-024,MAT.9.4.3,3,3,Metin çıkarıldı; analitik inceleme açık,0dc9cb3036eb7e84091543d03176bd33e9b871ad10bf8f147bce5f2a2421ee39
+PGKT-025,MAT.9.7.1; MAT.9.7.2,6,3,Metin çıkarıldı; analitik inceleme açık,0ef5b8eb37f1c5abc8ee29d1ef214c98bc52a3c588d1947a247b08a14b074e29
+PGKT-026,MAT.10.2.1,8,0,Metin çıkarıldı; analitik inceleme açık,a10eedd4d0f88f6b74f09ea1067cc36ab1cff853f22020c45eabcacb4d017244
+PGKT-027,MAT.11.2.2,2,2,Metin çıkarıldı; analitik inceleme açık,ecb2e7b731f7da23fcfc710c449d0e1586dcbe5e51c78d2bfb2f3f40c449e849
+PGKT-028,MAT.11.3.7,11,0,Metin çıkarıldı; analitik inceleme açık,feec584448f3ff77dea14b4d622be998d37fceb8cc3f1bb773d2df81b53f2f09
+PGKT-029,MAT.9.4.3,3,3,Metin çıkarıldı; analitik inceleme açık,708ccd8a5b25ac4f1f9e428de556b703404bdfbbadaf20e3898d2342f35411c5
+PGKT-030,MAT.10.3.2,7,7,Metin çıkarıldı; analitik inceleme açık,f927660a2716278143d23e7588f0a1b43670737db4e5e551a06ecd63b2ce8510
+PGKT-031,MAT.10.4.6,10,10,Metin çıkarıldı; analitik inceleme açık,e6eb7c7bbd8c400871aaeb5af2aeb9e49fb7e665d7c1064fff4804f8737e6d0b
+PGKT-032,MAT.10.2.1,8,0,Metin çıkarıldı; analitik inceleme açık,c3929975a01d208c9bbbd4a9dd3a22079169a4cd73587c9a4720ddebcb468c8d
+PGKT-033,MAT.9.5.1,10,0,Metin çıkarıldı; analitik inceleme açık,8a047ee7653ef11a9ad5b57a2da253f0acad46dcdd22bfd761e5dec572bce1e8
+PGKT-034,MAT.9.2.3,10,10,Metin çıkarıldı; analitik inceleme açık,794418060922f5520150fc6e0c415dadeec861dd588604534ee286e1cc665640
+OKU-01,OB1; MAT.10.2.1,8,0,Metin çıkarıldı; analitik inceleme açık,1f3a8d7348a18496811687499830fd8effacd05744445f9bb4a9ddabae80d373
+OKU-02,OB2; MAT.9.6.1,8,0,Metin çıkarıldı; analitik inceleme açık,3270c1258b04ca1155321bce3e2aed960b6a2a19761819b94eb54efe3135e11f
+OKU-03,OB3; MAT.9.2.3,10,10,Metin çıkarıldı; analitik inceleme açık,a54635a39b88f5d6a5203bccd84fba6a4866555cb280ef2bae6f11662814fc06
+OKU-04,OB4; MAT.9.6.1,8,0,Metin çıkarıldı; analitik inceleme açık,a137a87dceb05a74df8182647cd7c980a1b723e1ad1d63de68c089a71555af0a
+OKU-05,OB5; MAT.9.4.1,5,0,Metin çıkarıldı; analitik inceleme açık,fe99719f05f3bdc3a6a30151718ac448a339aade43e9f6590e8ccbb4ae5d5487
+OKU-06,OB6; MAT.10.2.1,8,0,Metin çıkarıldı; analitik inceleme açık,5ccb580852af9775535ae441e6af71f6f09bd1271c4602b8f083525232a48053
+OKU-07,OB7; MAT.9.6.1,8,0,Metin çıkarıldı; analitik inceleme açık,af212e9726e750e93640a3ebff4bb2b4992ed82deb68d2a609d3975ecb5167bd
+OKU-08,OB8; MAT.9.2.3,10,10,Metin çıkarıldı; analitik inceleme açık,c0c93ae84a06e99740a323fa6ba4087e26e828971a16c70492ea9ddee621ad03
+OKU-09,MAT.9.4.5,10,10,Metin çıkarıldı; analitik inceleme açık,64d45cea7f0dd5b61af4552fd5a8d3a4a34832acb057335dbc6ae5baf3aaf35b
+SDL-01,MAT.9.2.3 hazırlık,10,10,Metin çıkarıldı; analitik inceleme açık,d90f3477027a0d1745fed6b54173e5021ce89dd8440d24637e1e16d503038476
+SDL-02,MAT.10.4.2/6 koşullu,21,11,Metin çıkarıldı; analitik inceleme açık,d90f3477027a0d1745fed6b54173e5021ce89dd8440d24637e1e16d503038476
+SDL-03,MAT.9.7.1/2 kısmi,6,0,Metin çıkarıldı; analitik inceleme açık,d90f3477027a0d1745fed6b54173e5021ce89dd8440d24637e1e16d503038476
+SDL-04,MAT.9.2.1 kısmi,11,0,Metin çıkarıldı; analitik inceleme açık,d90f3477027a0d1745fed6b54173e5021ce89dd8440d24637e1e16d503038476
+SDL-05,MAT.10.3.1 kısmi,5,0,Metin çıkarıldı; analitik inceleme açık,d90f3477027a0d1745fed6b54173e5021ce89dd8440d24637e1e16d503038476
+SDL-06,MAT.10.2.1/2 kısmi,11,0,Metin çıkarıldı; analitik inceleme açık,d90f3477027a0d1745fed6b54173e5021ce89dd8440d24637e1e16d503038476
+SDL-07,MAT.10.4.2/6 koşullu,21,11,Metin çıkarıldı; analitik inceleme açık,d90f3477027a0d1745fed6b54173e5021ce89dd8440d24637e1e16d503038476
+SDL-08,MAT.9.2.3 kısmi,10,10,Metin çıkarıldı; analitik inceleme açık,d90f3477027a0d1745fed6b54173e5021ce89dd8440d24637e1e16d503038476
+SDL-09,MAT.9.2.3 koşullu,10,10,Metin çıkarıldı; analitik inceleme açık,d90f3477027a0d1745fed6b54173e5021ce89dd8440d24637e1e16d503038476

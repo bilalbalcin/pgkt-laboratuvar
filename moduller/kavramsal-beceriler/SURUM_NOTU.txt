@@ -1,0 +1,1 @@
+V2.11 — bağımsız yayın adayı. Canlı dağıtım ve gerçek tarayıcı testi bekliyor.

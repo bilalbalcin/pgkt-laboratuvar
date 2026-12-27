@@ -1,0 +1,110 @@
+[
+  {
+    "id": "OKU-01",
+    "code": "OB1",
+    "name": "Bilgi Okuryazarlığı",
+    "task": "İki kurgusal kaynağın örneklem ve ölçüm tanımlarını karşılaştır",
+    "math": "Oranlar ve örneklem",
+    "product": "Kaynak seçimi ve gerekçe",
+    "status": "HTML prototipi",
+    "official_subcomponents": "doğrulanmadı",
+    "human_review": null,
+    "file": "oku-01.html"
+  },
+  {
+    "id": "OKU-02",
+    "code": "OB2",
+    "name": "Dijital Okuryazarlık",
+    "task": "Elektronik tabloda hatalı hücre başvurusunu bul",
+    "math": "Ağırlıklı ortalama",
+    "product": "Formül ve bağımsız kontrol",
+    "status": "HTML prototipi",
+    "official_subcomponents": "doğrulanmadı",
+    "human_review": null,
+    "file": "oku-02.html"
+  },
+  {
+    "id": "OKU-03",
+    "code": "OB3",
+    "name": "Finansal Okuryazarlık",
+    "task": "Sabit ücretli ve birim ücretli iki tarifeyi karşılaştır",
+    "math": "Doğrusal eşitsizlik",
+    "product": "Başabaş noktası ve bütçe kararı",
+    "status": "HTML prototipi",
+    "official_subcomponents": "doğrulanmadı",
+    "human_review": null,
+    "file": "oku-03.html"
+  },
+  {
+    "id": "OKU-04",
+    "code": "OB4",
+    "name": "Görsel Okuryazarlık",
+    "task": "Aynı verinin iki farklı eksenle çizilmiş grafiğini incele",
+    "math": "Ölçek ve değişim oranı",
+    "product": "Düzeltilmiş grafik ve yorum",
+    "status": "HTML prototipi",
+    "official_subcomponents": "doğrulanmadı",
+    "human_review": null,
+    "file": "oku-04.html"
+  },
+  {
+    "id": "OKU-05",
+    "code": "OB5",
+    "name": "Kültür Okuryazarlığı",
+    "task": "Kurgusal motifin dönüşümlerini incele (belgelenmiş örnek bekliyor)",
+    "math": "Geometrik dönüşümler",
+    "product": "Matematiksel yapı ile kültürel yorum ayrımı",
+    "status": "HTML prototipi",
+    "official_subcomponents": "doğrulanmadı",
+    "human_review": null,
+    "file": "oku-05.html"
+  },
+  {
+    "id": "OKU-06",
+    "code": "OB6",
+    "name": "Vatandaşlık Okuryazarlığı",
+    "task": "Kurgusal belediye hizmetinin erişim ölçütlerini karşılaştır",
+    "math": "Koşullu oranlar",
+    "product": "Kamusal karar ve sınırlılık",
+    "status": "HTML prototipi",
+    "official_subcomponents": "doğrulanmadı",
+    "human_review": null,
+    "file": "oku-06.html"
+  },
+  {
+    "id": "OKU-07",
+    "code": "OB7",
+    "name": "Veri Okuryazarlığı",
+    "task": "Eksik gözlemlerin ortalamaya etkisini araştır",
+    "math": "Merkezî eğilim",
+    "product": "Eksik veri varsayımları ve duyarlılık",
+    "status": "HTML prototipi",
+    "official_subcomponents": "doğrulanmadı",
+    "human_review": null,
+    "file": "oku-07.html"
+  },
+  {
+    "id": "OKU-08",
+    "code": "OB8",
+    "name": "Sürdürülebilirlik Okuryazarlığı",
+    "task": "İki enerji seçeneğinin kullanım süresine göre tüketimini karşılaştır",
+    "math": "Doğrusal enerji modelleri",
+    "product": "Sistem sınırı ve tüketim kararı",
+    "status": "HTML prototipi",
+    "official_subcomponents": "doğrulanmadı",
+    "human_review": null,
+    "file": "oku-08.html"
+  },
+  {
+    "id": "OKU-09",
+    "code": "OB9",
+    "name": "Sanat Okuryazarlığı",
+    "task": "Sabit çerçevede benzer dikdörtgenleri karşılaştır",
+    "math": "Benzerlik ve oran",
+    "product": "Matematiksel çözümleme ve estetik yorum",
+    "status": "HTML prototipi",
+    "official_subcomponents": "doğrulanmadı",
+    "human_review": null,
+    "file": "oku-09.html"
+  }
+]
