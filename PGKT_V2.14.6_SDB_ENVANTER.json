@@ -1,0 +1,464 @@
+{
+  "version": "2.14.6",
+  "source": {
+    "title": "Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni (2025)",
+    "url": "https://tymm.meb.gov.tr/upload/brosur/ortak_metin.pdf",
+    "library_id": "libfile_83b0e39f1f8c8191848f24fe74f5c70e",
+    "pdf_pages": 158,
+    "appendix": "EK-11",
+    "printed_pages": "122–130",
+    "pdf_page_range": [
+      123,
+      131
+    ]
+  },
+  "scope_note": "Yalnızca resmî kod envanteri. Gösterge metinleri yeniden yayımlanmamış; görev atamalarının geçerliği veya öğrenci becerisi gerçekleşmesi bu envanterden çıkarılamaz.",
+  "counts": {
+    "skills": 9,
+    "components": 36,
+    "indicators": 189
+  },
+  "skills": [
+    {
+      "code": "SDB1.1",
+      "label": "Kendini tanıma (öz farkındalık)",
+      "printed_page": 122,
+      "pdf_page": 123,
+      "components": [
+        {
+          "code": "SDB1.1.SB1",
+          "indicators": [
+            "SDB1.1.SB1.G1",
+            "SDB1.1.SB1.G2",
+            "SDB1.1.SB1.G3",
+            "SDB1.1.SB1.G4",
+            "SDB1.1.SB1.G5",
+            "SDB1.1.SB1.G6"
+          ]
+        },
+        {
+          "code": "SDB1.1.SB2",
+          "indicators": [
+            "SDB1.1.SB2.G1",
+            "SDB1.1.SB2.G2",
+            "SDB1.1.SB2.G3",
+            "SDB1.1.SB2.G4",
+            "SDB1.1.SB2.G5"
+          ]
+        },
+        {
+          "code": "SDB1.1.SB3",
+          "indicators": [
+            "SDB1.1.SB3.G1",
+            "SDB1.1.SB3.G2",
+            "SDB1.1.SB3.G3",
+            "SDB1.1.SB3.G4",
+            "SDB1.1.SB3.G5"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SDB1.2",
+      "label": "Kendini düzenleme (öz düzenleme)",
+      "printed_page": 123,
+      "pdf_page": 124,
+      "components": [
+        {
+          "code": "SDB1.2.SB1",
+          "indicators": [
+            "SDB1.2.SB1.G1",
+            "SDB1.2.SB1.G2",
+            "SDB1.2.SB1.G3",
+            "SDB1.2.SB1.G4",
+            "SDB1.2.SB1.G5",
+            "SDB1.2.SB1.G6"
+          ]
+        },
+        {
+          "code": "SDB1.2.SB2",
+          "indicators": [
+            "SDB1.2.SB2.G1",
+            "SDB1.2.SB2.G2",
+            "SDB1.2.SB2.G3",
+            "SDB1.2.SB2.G4",
+            "SDB1.2.SB2.G5",
+            "SDB1.2.SB2.G6",
+            "SDB1.2.SB2.G7",
+            "SDB1.2.SB2.G8"
+          ]
+        },
+        {
+          "code": "SDB1.2.SB3",
+          "indicators": [
+            "SDB1.2.SB3.G1",
+            "SDB1.2.SB3.G2",
+            "SDB1.2.SB3.G3",
+            "SDB1.2.SB3.G4",
+            "SDB1.2.SB3.G5",
+            "SDB1.2.SB3.G6",
+            "SDB1.2.SB3.G7"
+          ]
+        },
+        {
+          "code": "SDB1.2.SB4",
+          "indicators": [
+            "SDB1.2.SB4.G1",
+            "SDB1.2.SB4.G2",
+            "SDB1.2.SB4.G3",
+            "SDB1.2.SB4.G4",
+            "SDB1.2.SB4.G5",
+            "SDB1.2.SB4.G6",
+            "SDB1.2.SB4.G7",
+            "SDB1.2.SB4.G8"
+          ]
+        },
+        {
+          "code": "SDB1.2.SB5",
+          "indicators": [
+            "SDB1.2.SB5.G1",
+            "SDB1.2.SB5.G2",
+            "SDB1.2.SB5.G3",
+            "SDB1.2.SB5.G4"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SDB1.3",
+      "label": "Kendine uyarlama (öz yansıtma)",
+      "printed_page": 124,
+      "pdf_page": 125,
+      "components": [
+        {
+          "code": "SDB1.3.SB1",
+          "indicators": [
+            "SDB1.3.SB1.G1",
+            "SDB1.3.SB1.G2",
+            "SDB1.3.SB1.G3"
+          ]
+        },
+        {
+          "code": "SDB1.3.SB2",
+          "indicators": [
+            "SDB1.3.SB2.G1",
+            "SDB1.3.SB2.G2",
+            "SDB1.3.SB2.G3"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SDB2.1",
+      "label": "İletişim",
+      "printed_page": 125,
+      "pdf_page": 126,
+      "components": [
+        {
+          "code": "SDB2.1.SB1",
+          "indicators": [
+            "SDB2.1.SB1.G1",
+            "SDB2.1.SB1.G2",
+            "SDB2.1.SB1.G3",
+            "SDB2.1.SB1.G4",
+            "SDB2.1.SB1.G5",
+            "SDB2.1.SB1.G6"
+          ]
+        },
+        {
+          "code": "SDB2.1.SB2",
+          "indicators": [
+            "SDB2.1.SB2.G1",
+            "SDB2.1.SB2.G2",
+            "SDB2.1.SB2.G3",
+            "SDB2.1.SB2.G4",
+            "SDB2.1.SB2.G5",
+            "SDB2.1.SB2.G6"
+          ]
+        },
+        {
+          "code": "SDB2.1.SB3",
+          "indicators": [
+            "SDB2.1.SB3.G1",
+            "SDB2.1.SB3.G2",
+            "SDB2.1.SB3.G3",
+            "SDB2.1.SB3.G4",
+            "SDB2.1.SB3.G5",
+            "SDB2.1.SB3.G6",
+            "SDB2.1.SB3.G7",
+            "SDB2.1.SB3.G8",
+            "SDB2.1.SB3.G9"
+          ]
+        },
+        {
+          "code": "SDB2.1.SB4",
+          "indicators": [
+            "SDB2.1.SB4.G1",
+            "SDB2.1.SB4.G2",
+            "SDB2.1.SB4.G3",
+            "SDB2.1.SB4.G4",
+            "SDB2.1.SB4.G5",
+            "SDB2.1.SB4.G6"
+          ]
+        },
+        {
+          "code": "SDB2.1.SB5",
+          "indicators": [
+            "SDB2.1.SB5.G1",
+            "SDB2.1.SB5.G2",
+            "SDB2.1.SB5.G3",
+            "SDB2.1.SB5.G4",
+            "SDB2.1.SB5.G5"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SDB2.2",
+      "label": "İş birliği",
+      "printed_page": 126,
+      "pdf_page": 127,
+      "components": [
+        {
+          "code": "SDB2.2.SB1",
+          "indicators": [
+            "SDB2.2.SB1.G1",
+            "SDB2.2.SB1.G2",
+            "SDB2.2.SB1.G3",
+            "SDB2.2.SB1.G4"
+          ]
+        },
+        {
+          "code": "SDB2.2.SB2",
+          "indicators": [
+            "SDB2.2.SB2.G1",
+            "SDB2.2.SB2.G2",
+            "SDB2.2.SB2.G3",
+            "SDB2.2.SB2.G4"
+          ]
+        },
+        {
+          "code": "SDB2.2.SB3",
+          "indicators": [
+            "SDB2.2.SB3.G1",
+            "SDB2.2.SB3.G2",
+            "SDB2.2.SB3.G3",
+            "SDB2.2.SB3.G4",
+            "SDB2.2.SB3.G5",
+            "SDB2.2.SB3.G6",
+            "SDB2.2.SB3.G7",
+            "SDB2.2.SB3.G8",
+            "SDB2.2.SB3.G9"
+          ]
+        },
+        {
+          "code": "SDB2.2.SB4",
+          "indicators": [
+            "SDB2.2.SB4.G1",
+            "SDB2.2.SB4.G2",
+            "SDB2.2.SB4.G3",
+            "SDB2.2.SB4.G4",
+            "SDB2.2.SB4.G5",
+            "SDB2.2.SB4.G6",
+            "SDB2.2.SB4.G7",
+            "SDB2.2.SB4.G8"
+          ]
+        },
+        {
+          "code": "SDB2.2.SB5",
+          "indicators": [
+            "SDB2.2.SB5.G1",
+            "SDB2.2.SB5.G2",
+            "SDB2.2.SB5.G3",
+            "SDB2.2.SB5.G4",
+            "SDB2.2.SB5.G5"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SDB2.3",
+      "label": "Sosyal farkındalık",
+      "printed_page": 127,
+      "pdf_page": 128,
+      "components": [
+        {
+          "code": "SDB2.3.SB1",
+          "indicators": [
+            "SDB2.3.SB1.G1",
+            "SDB2.3.SB1.G2",
+            "SDB2.3.SB1.G3",
+            "SDB2.3.SB1.G4"
+          ]
+        },
+        {
+          "code": "SDB2.3.SB2",
+          "indicators": [
+            "SDB2.3.SB2.G1",
+            "SDB2.3.SB2.G2",
+            "SDB2.3.SB2.G3",
+            "SDB2.3.SB2.G4"
+          ]
+        },
+        {
+          "code": "SDB2.3.SB3",
+          "indicators": [
+            "SDB2.3.SB3.G1",
+            "SDB2.3.SB3.G2",
+            "SDB2.3.SB3.G3",
+            "SDB2.3.SB3.G4",
+            "SDB2.3.SB3.G5",
+            "SDB2.3.SB3.G6"
+          ]
+        },
+        {
+          "code": "SDB2.3.SB4",
+          "indicators": [
+            "SDB2.3.SB4.G1",
+            "SDB2.3.SB4.G2",
+            "SDB2.3.SB4.G3",
+            "SDB2.3.SB4.G4"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SDB3.1",
+      "label": "Uyum",
+      "printed_page": 128,
+      "pdf_page": 129,
+      "components": [
+        {
+          "code": "SDB3.1.SB1",
+          "indicators": [
+            "SDB3.1.SB1.G1",
+            "SDB3.1.SB1.G2",
+            "SDB3.1.SB1.G3"
+          ]
+        },
+        {
+          "code": "SDB3.1.SB2",
+          "indicators": [
+            "SDB3.1.SB2.G1",
+            "SDB3.1.SB2.G2",
+            "SDB3.1.SB2.G3",
+            "SDB3.1.SB2.G4"
+          ]
+        },
+        {
+          "code": "SDB3.1.SB3",
+          "indicators": [
+            "SDB3.1.SB3.G1",
+            "SDB3.1.SB3.G2",
+            "SDB3.1.SB3.G3"
+          ]
+        },
+        {
+          "code": "SDB3.1.SB4",
+          "indicators": [
+            "SDB3.1.SB4.G1",
+            "SDB3.1.SB4.G2",
+            "SDB3.1.SB4.G3"
+          ]
+        },
+        {
+          "code": "SDB3.1.SB5",
+          "indicators": [
+            "SDB3.1.SB5.G1",
+            "SDB3.1.SB5.G2",
+            "SDB3.1.SB5.G3"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SDB3.2",
+      "label": "Esneklik",
+      "printed_page": 129,
+      "pdf_page": 130,
+      "components": [
+        {
+          "code": "SDB3.2.SB1",
+          "indicators": [
+            "SDB3.2.SB1.G1",
+            "SDB3.2.SB1.G2",
+            "SDB3.2.SB1.G3",
+            "SDB3.2.SB1.G4",
+            "SDB3.2.SB1.G5",
+            "SDB3.2.SB1.G6",
+            "SDB3.2.SB1.G7"
+          ]
+        },
+        {
+          "code": "SDB3.2.SB2",
+          "indicators": [
+            "SDB3.2.SB2.G1",
+            "SDB3.2.SB2.G2",
+            "SDB3.2.SB2.G3",
+            "SDB3.2.SB2.G4",
+            "SDB3.2.SB2.G5"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SDB3.3",
+      "label": "Sorumlu karar verme",
+      "printed_page": 130,
+      "pdf_page": 131,
+      "components": [
+        {
+          "code": "SDB3.3.SB1",
+          "indicators": [
+            "SDB3.3.SB1.G1",
+            "SDB3.3.SB1.G2",
+            "SDB3.3.SB1.G3",
+            "SDB3.3.SB1.G4",
+            "SDB3.3.SB1.G5",
+            "SDB3.3.SB1.G6",
+            "SDB3.3.SB1.G7"
+          ]
+        },
+        {
+          "code": "SDB3.3.SB2",
+          "indicators": [
+            "SDB3.3.SB2.G1",
+            "SDB3.3.SB2.G2",
+            "SDB3.3.SB2.G3",
+            "SDB3.3.SB2.G4",
+            "SDB3.3.SB2.G5"
+          ]
+        },
+        {
+          "code": "SDB3.3.SB3",
+          "indicators": [
+            "SDB3.3.SB3.G1",
+            "SDB3.3.SB3.G2",
+            "SDB3.3.SB3.G3",
+            "SDB3.3.SB3.G4"
+          ]
+        },
+        {
+          "code": "SDB3.3.SB4",
+          "indicators": [
+            "SDB3.3.SB4.G1",
+            "SDB3.3.SB4.G2",
+            "SDB3.3.SB4.G3",
+            "SDB3.3.SB4.G4",
+            "SDB3.3.SB4.G5"
+          ]
+        },
+        {
+          "code": "SDB3.3.SB5",
+          "indicators": [
+            "SDB3.3.SB5.G1",
+            "SDB3.3.SB5.G2",
+            "SDB3.3.SB5.G3",
+            "SDB3.3.SB5.G4",
+            "SDB3.3.SB5.G5"
+          ]
+        }
+      ]
+    }
+  ]
+}

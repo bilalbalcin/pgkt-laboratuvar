@@ -1,0 +1,20 @@
+{
+  "release": "2.13.11",
+  "legacy_module_files": 45,
+  "legacy_module_files_byte_identical": 45,
+  "task_counts": [
+    17,
+    15,
+    21
+  ],
+  "total_tasks": 53,
+  "checked_literal_local_links": 394,
+  "node_syntax_checks": 118,
+  "static_errors": [],
+  "javascript_mock_and_contract_checks": 368,
+  "javascript_mock_errors": [],
+  "manual_browser_scenarios": 18,
+  "manual_browser_completed": 0,
+  "pedagogical_pre_review_tasks": 21,
+  "scope": "Actual browser, HTML rendering, real downloads and local/manual execution NOT verified. Code-contract and mock-DOM tests only. Independent editorial coding and classroom implementation not done."
+}

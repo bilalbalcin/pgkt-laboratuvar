@@ -1,0 +1,13 @@
+{
+  "version": "2.11",
+  "html_count": 22,
+  "activities": 17,
+  "scripts_checked": 70,
+  "syntax_errors": [],
+  "broken_local_links": [],
+  "panel_test_returncode": 0,
+  "panel_test_output": "PASS: validation, CSV escaping, import, duplicate, evidence, archive restore, filter, clear\n",
+  "browser_test": "pending",
+  "deployment": "not performed",
+  "scientific_validation": "pending"
+}

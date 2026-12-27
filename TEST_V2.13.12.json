@@ -1,0 +1,28 @@
+{
+  "version": "2.13.12",
+  "tasks": 53,
+  "cells": 371,
+  "sourceFiles": 55,
+  "sourceExcerptChecks": 670,
+  "sourceFingerprint": "07e3c89e66ba4ab7d025cd69f5cf8ccee10496de1d1dceb23b533a0289f54c3e",
+  "unchangedExistingModuleFiles": 73,
+  "proposalCounts": {
+    "E": 212,
+    "K": 137,
+    "R": 22
+  },
+  "independentCompletedAtStart": 0,
+  "staticLinks": 408,
+  "syntaxChecks": 122,
+  "newNodeTests": {
+    "checks": 467,
+    "failures": 0,
+    "scope": "Node.js katalog/karar veri sözleşmesi; gerçek tarayıcı veya bilimsel geçerlik testi değildir."
+  },
+  "previousNodeTests": {
+    "checks": 368,
+    "errors": []
+  },
+  "manualBrowserTestsPerformed": 0,
+  "errors": []
+}

@@ -1,0 +1,17 @@
+{
+  "release": "2.13.10",
+  "legacy_module_files": 45,
+  "legacy_module_files_byte_identical": 45,
+  "old_tasks": 32,
+  "new_tasks": 21,
+  "total_tasks": 53,
+  "matrix_cells": 168,
+  "matrix_default": "blank independent editorial code",
+  "checked_local_links": 366,
+  "node_syntax_checks": 114,
+  "static_errors": [],
+  "javascript_mock_checks": 195,
+  "javascript_mock_errors": [],
+  "real_browser": "NOT RUN: Chromium binary unavailable in executor; cloud browser file protocol blocked",
+  "scope": "Mock tests execute task JS with a minimal DOM model, not a browser. No teacher import or matrix import browser verification. No human participant validation."
+}

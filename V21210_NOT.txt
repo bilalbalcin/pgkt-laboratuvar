@@ -1,0 +1,1 @@
+15 görev sayfası, yazılı araştırma akışı, boş 570 hücre matrisi ve öğretmen paneli. Önceki sohbet simülasyonları henüz taşınmadı. Tarayıcı testi ve bilimsel doğrulama bekliyor. GitHub yüklenmedi.

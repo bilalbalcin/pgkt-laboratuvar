@@ -1,0 +1,1 @@
+V2.12.11: 15 görevde parametreli araştırma, hesaplama ve şematik görsel; deney kaydı JSON içinde. MBA-12 gözlem sayıları elle girilir; gerçek veri toplama yapılmaz. MBA-14 bağımsız rastgele deneyler; fiziksel deney kaydı ayrı metin alanında. MBA-15 alan modeli, gerçek arama değildir. Tarayıcı testi ve uzman doğrulaması bekliyor.

@@ -1,0 +1,2604 @@
+{
+  "schema": "pgkt-ilke-kanit-karar-1",
+  "version": "2.13.12",
+  "sourceFingerprint": "07e3c89e66ba4ab7d025cd69f5cf8ccee10496de1d1dceb23b533a0289f54c3e",
+  "cells": [
+    {
+      "id": "PGKT-018:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-018:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-018:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-018:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-018:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-018:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-018:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-019:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-019:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-019:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-019:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-019:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-019:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-019:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-020:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-020:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-020:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-020:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-020:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-020:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-020:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-021:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-021:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-021:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-021:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-021:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-021:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-021:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-022:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-022:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-022:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-022:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-022:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-022:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-022:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-023:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-023:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-023:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-023:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-023:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-023:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-023:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-024:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-024:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-024:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-024:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-024:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-024:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-024:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-025:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-025:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-025:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-025:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-025:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-025:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-025:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-026:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-026:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-026:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-026:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-026:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-026:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-026:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-027:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-027:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-027:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-027:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-027:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-027:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-027:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-028:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-028:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-028:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-028:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-028:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-028:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-028:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-029:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-029:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-029:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-029:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-029:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-029:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-029:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-030:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-030:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-030:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-030:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-030:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-030:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-030:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-031:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-031:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-031:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-031:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-031:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-031:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-031:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-032:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-032:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-032:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-032:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-032:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-032:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-032:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-033:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-033:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-033:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-033:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-033:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-033:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-033:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-034:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-034:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-034:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-034:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-034:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-034:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "PGKT-034:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-01:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-01:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-01:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-01:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-01:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-01:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-01:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-02:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-02:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-02:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-02:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-02:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-02:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-02:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-03:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-03:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-03:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-03:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-03:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-03:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-03:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-04:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-04:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-04:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-04:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-04:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-04:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-04:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-05:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-05:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-05:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-05:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-05:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-05:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-05:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-06:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-06:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-06:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-06:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-06:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-06:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-06:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-07:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-07:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-07:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-07:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-07:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-07:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-07:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-08:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-08:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-08:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-08:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-08:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-08:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-08:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-09:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-09:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-09:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-09:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-09:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-09:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-09:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-10:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-10:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-10:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-10:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-10:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-10:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-10:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-11:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-11:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-11:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-11:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-11:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-11:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-11:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-12:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-12:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-12:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-12:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-12:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-12:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-12:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-13:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-13:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-13:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-13:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-13:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-13:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-13:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-14:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-14:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-14:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-14:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-14:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-14:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-14:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-15:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-15:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-15:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-15:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-15:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-15:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "MBA-15:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-01:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-01:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-01:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-01:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-01:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-01:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-01:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-02:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-02:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-02:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-02:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-02:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-02:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-02:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-03:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-03:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-03:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-03:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-03:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-03:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-03:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-04:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-04:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-04:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-04:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-04:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-04:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-04:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-05:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-05:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-05:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-05:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-05:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-05:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-05:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-06:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-06:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-06:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-06:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-06:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-06:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-06:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-07:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-07:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-07:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-07:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-07:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-07:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-07:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-08:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-08:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-08:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-08:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-08:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-08:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-08:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-09:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-09:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-09:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-09:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-09:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-09:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-09:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-10:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-10:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-10:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-10:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-10:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-10:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-10:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-11:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-11:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-11:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-11:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-11:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-11:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-11:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-12:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-12:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-12:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-12:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-12:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-12:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-12:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-13:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-13:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-13:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-13:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-13:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-13:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-13:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-14:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-14:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-14:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-14:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-14:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-14:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-14:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-15:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-15:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-15:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-15:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-15:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-15:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-15:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-16:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-16:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-16:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-16:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-16:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-16:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-16:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-17:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-17:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-17:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-17:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-17:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-17:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-17:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-18:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-18:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-18:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-18:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-18:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-18:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-18:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-19:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-19:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-19:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-19:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-19:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-19:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-19:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-20:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-20:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-20:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-20:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-20:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-20:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-20:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-21:I1",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-21:I2",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-21:I3",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-21:I4",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-21:I5",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-21:I6",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    },
+    {
+      "id": "EGT-21:I7",
+      "decision": "",
+      "evidence": "",
+      "location": "",
+      "rationale": ""
+    }
+  ]
+}

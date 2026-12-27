@@ -1,27 +1,13 @@
-[README.txt](https://github.com/user-attachments/files/36870261/README.txt)
-PGKT Matematik Ders Kitabı Tasarım Laboratuvarı — V2.4
-26 Aralık 2026
+# PGKT V2.13.12
 
-ÇEVRİMDIŞI KULLANIM
-1. ZIP arşivini bir klasöre tamamen çıkarın.
-2. Klasördeki index.html dosyasını Chrome veya Edge ile açın.
-3. Etkinlik seçin. Tüm HTML dosyalarını aynı klasörde tutun.
-4. Katalogda aday program bileşenine göre filtreleyebilir, etkinlik bilgi kartlarını ve DT01–DT10 denetimini açabilirsiniz.
-5. Öğrenci ve tasarım kayıtlarını indirin. Yenileme ve sayfadan ayrılma oturum verilerini temizler.
-6. PGKT-003, PGKT-004, PGKT-005 ve PGKT-006'te tasarım seçenekleri ve destek değişiklikleri kayıtları temizlemeden önce onay ister.
+1. ZIP içeriğini tek klasöre bütünüyle çıkarın. Dosyaları tek tek yüklemeye gerek yoktur.
+2. Ana klasörde index.html dosyasını güncel bir tarayıcıda açın. JavaScript etkin olmalı; internet gerekmez.
+3. 17 kavramsal + 15 alan + 21 eğilim görevi = 53 görev. Önceki 53 görevin bütün modül dosyaları korunmuştur.
+4. Eğilim görevleri: ilk düşünce ve sonraki araştırma ayrı; öğrenci taslağı, oyun ve şekil kaydı JSON ile saklanabilir ve aynı görevde geri açılabilir. Editör kayıtları ve matris için JSON; matris incelemesi için ayrıca CSV. V2.13.10 kayıtları da okunabilir; eski matriste konum alanı yoksa eksik konum olarak işaretlenir.
+5. Kayıtlar tarayıcı belleğindedir. İndirme isteği dosyanın gerçekten kaydedildiği garantisi değildir; indirilen dosyayı kontrol edin. Ad, okul veya kişisel bilgi yazmayın. Görünümler şifreli yetkilendirme sağlamaz.
+6. Ana sayfadaki Tarayıcı kabul formu (testler/tarayici-kabul.html) 18 manuel senaryoyu içerir. Başlangıçta bütün sonuçlar boştur. Sonucu JSON olarak saklayabilirsiniz.
+7. Teknik benzetim testi: Node.js kuruluysa klasörde node testler/kayit-test.cjs. Bu gerçek tarayıcı testi değildir.
+8. DENETIM.md güncel teknik durum, PEDAGOJIK_DENETIM_V2.13.11.md 21 eğilim görevinin önceki ön incelemesi. Önceki denetimler geçmiş kayıt olarak saklandı. GitHub yayını yapılmadı.
 
-İÇERİK
-PGKT-001: V1.1; V2.0 paketinden değiştirilmeden korundu.
-PGKT-002: V1.0; V2.0 paketinden değiştirilmeden korundu.
-PGKT-003: V1.0; bağımsız üçgen alanı etkinliği, dört görünüm, yedi değiştirilebilir destek, araştırma tablosu, sayısal kontrol, referans çözüm, DT değerlendirmesi ve dışa aktarım.
-PGKT-004: V1.0; doğrusal fonksiyonun dinamik modeli, dört görünüm, yedi destek seçeneği, araştırma tablosu, katsayı kontrolü, referans çözüm, DT değerlendirmesi ve dışa aktarım.
-PGKT-005: V1.0; karesel referans fonksiyon, dinamik dönüşüm, tepe ve simetri, gerçek sıfırlar, sekiz destek seçeneği, dört görünüm, öğrenci tablosu, parametre kontrolü ve DT değerlendirmesi.
-PGKT-006: V1.0; 8 eş dilimli çark, dört parametre seçeneği, sözde rastgele deney, deney öncesi plan kaydı, 7 destek, oran tablosu, sayısal kontrol, DT denetimi.
-bilgi-kartlari.html: altı pilotun bilgi kartları ve ortak DT01–DT10 editöryal kontrol aracı.
-index.html: altı etkinlikli katalog ve aday bileşen filtresi.
-
-YAYINA HAZIRLIK
-Program bileşeni etiketleri adaydır. PGKT-003 için MAT.10.1.3, PGKT-004 için MAT.9.2.1 ve PGKT-005 için MAT.10.4.2 kısmi bağlantıları resmî MEB tema sayfalarından doğrulanmıştır; diğer kodlar ve tam çıktı kapsamı beklenmektedir. PGKT-006 için resmî kod henüz atanmamıştır.
-Bilimsel kaynak eşleştirmesi, bağımsız uzman incelemesi ve gerçek kullanıcı testleri beklenmektedir.
-DT01–DT10 geliştirme ölçütleridir; doğrulanmış ölçek olarak kullanılmamalıdır.
-Site internette yayımlanmamıştır; gerçek karekodlar daha sonra oluşturulmalıdır.
+9. V2.13.12 yeni İlke–kanıt atlası: ana sayfadan veya moduller/ilke-kanit/index.html dosyasından açılır. 53 görev × 7 tasarım ilkesi, 371 geliştirici ön incelemesi; alıntı/konum, yorum, kontrol sorusu, bağımsız karar kayıtları, filtre ve JSON/CSV. Bağımsız kayıtlar başlangıçta boştur. Toplam kalite puanı yoktur. Kaynak kitap V1.10 çalışma metni; güncel program/kitapla nihai teyit gereklidir.
+10. Yeni veri sözleşmesi testi: node testler/ilke-kayit-test.cjs. Yeni gerçek tarayıcı kontrolü moduller/ilke-kanit/yontem.html altında 6 açık senaryo; uygulanmış sayılmaz. Ayrıntılar TEST_V2.13.12.json ve DENETIM_V2.13.12.md içindedir.

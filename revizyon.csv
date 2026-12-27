@@ -1,0 +1,12 @@
+﻿oncelik,kapsam,bulgu,revizyon,durum,uzman_onayi
+P0,Tüm görevler,Kaynak ilişkisi 95/95 N,Kitap sayfası ve köken kanıtı ayrı doğrulansın,Açık,
+P0,SDL-01–09,1701 gösterge N,Resmi gösterge metni ve görev kanıtı karşılaştırılsın,Açık,
+P1,OKU-04 / OKU-09,Önceki raporda görsel temsil eksikliği,Gerçek SVG grafik ve kompozisyon ekle,Açık,
+P1,SDL-05,Önceki raporda bilgi bağımlılığı zayıf,Ayrı rol kartları ve ortak ürün,Açık,
+P1,BTG-04,Tekrarlı örnekleme sınırlı,Çoklu deney dağılımı ve model sınırı,Açık,
+P1,DEG-16,Önceki raporda fark yönü belirsiz,İşaret yönünü ve birimi doğrula,Açık,
+P1,DEG-02/04; DEG-09/20; DEG-15,Önceki raporlarda işlevsel örtüşme,Değer–matematik ilişkisini ayrıştır,Açık,
+P1,MBA-05/10; PGKT-020/024,Önceki revizyon adayları,Matematiksel karar alanını güçlendir,Açık,
+P0,Tüm modüller,Gerçek tarayıcı ve panel aktarımı doğrulanmadı,Kabul testi ve JSON uyumluluğu,Açık,
+P1,İlke matrisi,665 bağımsız karar boş,Kanıt konumu ve uzman kararı,Açık,
+P1,Akademik kitap,Güncel kitap sürümü eşleşmesi açık,Bölüm ve görev bağlantısını doğrula,Açık,
