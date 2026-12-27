@@ -1,0 +1,2 @@
+# V2.19.7.1
+31 açık görev incelendi: {'D': 13, 'K': 14, 'A': 4}. Aday kodları yerel program metninde bulundu. Kısmi/dolaylı analitik öneri, tam uyum veya süreç bileşeni doğrulaması değildir. Önceki envanter ve HTML görevleri değiştirilmedi. EGT ortak data.js özeti eklendi; task.js davranış denetimi açık. Ortak Metin, uzman onayı ve tarayıcı testi açık. Yeni sayfa önceki denetime geri bağlantılı; ana menü bağlantısı açık.

@@ -1,0 +1,2 @@
+# V2.19.3 denetimi
+Dört SDB görevi revize edildi. Ortak app.js, data.js ve modül index değişti. Rol kartları eklendi. SDL-05 ayrı fiziksel dağıtım ve öz bildirim; SDL-06 toplam/minimum/fark çatışması; SDL-07 yeni model kaydı; SDL-08 ikinci yöntem kaydı. İki Node sözdizimi ve dört Python matematik kontrolü başarılı. Gerçek tarayıcı, panel aktarımı, bağımsız onay ve gösterge eşleştirmesi yapılmadı. Metin kayıtları yöntemlerin niteliğini doğrulamaz. Rol kartları güvenli erişim kontrolü değildir. SDL-07 yeni koşul iki değişikliği birlikte içerir.

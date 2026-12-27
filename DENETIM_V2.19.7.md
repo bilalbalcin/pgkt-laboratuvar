@@ -1,0 +1,2 @@
+# V2.19.7 — Kod varlığı denetimi
+95 görev, 64 görevde tüm MAT aday kodları PDF metninde bulundu; 31 açık. 30 boş aday ve yalnız OB9 dahil. Fiziksel PDF sayfaları, görev dosyası SHA256 kaydedildi. K2/K3 yeniden inceleme gerekli, K4 boş. SDB 1701 ve ilke 665 hücre değiştirilmedi. Kaynak: yerel 2026 MEB program PDF metni. Güncel resmî yayın durumu ayrıca doğrulanmadı. Ortak Metin alt göstergeleri, tarayıcı ve uzman onayı açık. K1–K4 bu denetim için yerel sınıflama; KR kaynak ilişkisi kodları değişmedi.

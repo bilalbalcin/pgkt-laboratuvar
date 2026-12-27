@@ -1,0 +1,2 @@
+# V2.19.7.3 — Süreç bileşeni ön envanteri
+95 görev, 468 aday süreç satırı, 62 görevde otomatik metin çıkarımı. Tüm kararlar N; bağımsız onay boş. Metin yerel programın pdftotext çıktısından otomatik ayrıştırıldı; satır sınırları ve metin bütünlüğü insan tarafından doğrulanmadı. Önceki harf adayları yalnızca tarihsel izdir, özellikle çoklu kodlarda ayrı doğrulanmalıdır. Dört revize göreve yeni aday atanmadı. HTML ve ortak JS özetleri kaydedildi. Görev kanıtı ve içerik uyumu henüz denetlenmedi. Önceki 199 dosya korundu.

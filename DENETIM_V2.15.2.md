@@ -1,0 +1,3 @@
+# V2.15.2 — Denetim
+V2.15.1 ZIP CRC kontrolü başarılı. Önceki dosyalar korundu; yalnızca değer atlası giriş sayfasına bağlantı eklendi. 20 değer ve alan dağılımı MEB programlar arası bileşenler sayfasıyla karşılaştırıldı. D1.2.7, D1.3.4, D3.2.3, D3.2.6, D16.3.3, D17.3.2 kodları resmî EDE portalında görüldü; görev ilişkileri adaydır. Diğer 16 değer için alt kod denetimi açık. DEG-01 yeni bağımsız prototip; eşit ve oransal dağılım matematiksel kontrolü ve JS sözdizimi başarılı. Gerçek tarayıcı, erişilebilirlik, uzman onayı, öğretmen paneli uyumu ve program çıktısı denetimi yapılmadı. SDB açıkları sürüyor. GitHub yayını yok.
+Kaynaklar: https://tymm.meb.gov.tr/programlar-arasi-bilesenler ve https://tymm.meb.gov.tr/beceriler/erdem-deger-eylem-cercevesi/

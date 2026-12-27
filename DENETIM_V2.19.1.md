@@ -1,0 +1,2 @@
+# V2.19.1 — Kısmi görev revizyonu
+MBA-05: değişken indirim ve kargo, eşik ve tercih bölgeleri. MBA-10: toplam ve koşullu olasılık, sıfır olay sınırı, varsayımsal %8 karar eşiği. İki HTML değiştirildi; 2 JS sözdizimi ve 6 hesaplama testi başarılı. Diğer dosyalar korundu. PGKT-020 ve PGKT-024 sonraki alt aşamaya bırakıldı. Kaynak envanteri ve ilke matrisi yeniden eşleştirilmedi. Öğretmen paneli ve gerçek tarayıcı test edilmedi. Bağımsız onay yok. GitHub yüklemesi yok.

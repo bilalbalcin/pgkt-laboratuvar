@@ -1,0 +1,3 @@
+# V2.15.5 denetimi — 27.12.2026
+V2.15.4 ZIP CRC kontrolü başarılı. Beş yeni HTML, atlas bağlantıları ve bu rapor eklendi. Node sözdizimi kontrolü 5/5 başarılı. Gerçek tarayıcı ve insan değerlendirmesi yapılmadı. Önceki dosyalar atlas giriş sayfası dışında bayt düzeyinde korundu.
+Resmî kaynak: https://tymm.meb.gov.tr/beceriler/erdem-deger-eylem-cercevesi/ (27.12.2026). Kodların varlığı kontrol edildi; eşleştirmeler tasarım önerisidir. D13.2.3 için gerçek katılım kanıtı yoktur. D7 motif kodlaması ve tüm sayısal bağlamlar tasarım tercihidir. Öğretmen cevapları öğrenciye açık; JSON panel uyumu, SDB, ilke matrisi ve 2026 program çıktıları açık. Envanter aday statüleri korunmuştur; HTML varlığı bilimsel kabul değildir. Kalan değerler D2,D4,D9,D15,D18,D19. GitHub işlemi yok.

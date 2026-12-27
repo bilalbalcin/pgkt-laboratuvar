@@ -1,0 +1,4 @@
+# V2.19.7.3.4
+21 eğilim görevi; 166 süreç satırı. Dağılım: {'2': 52, '1': 47, '3': 23, '0': 44}. Toplam değerlendirilen: 392 / 757.
+
+Statik kaynak incelemesi: data.js, task.js ve görev dosya özetleri. Ortak kaynak SHA256: {'moduller/egilimler/data.js': '7d4610fff642ed5707a141183087f41aa06c01f795e4a5c9f865d3799a1caee1', 'moduller/egilimler/task.js': 'e11c4c669ef80e8294732dfd743e8d06c83675bcd0068d450f7616e5e999964f'}. Önceki resmî metinler taşındı; PDF satır doğrulaması yapılmadı. Kararlar analitik ön öneridir, bağımsız onay değildir. HTML değiştirilmedi. EGT-10 hiyerarşi yerine köşegen ispatı; EGT-18 EBOB/EKOK yerine tek sayının bölenleri; EGT-08 veri toplama ve analiz zorunlu değil; EGT-06 logo verileri yapay. EGT-04 bağlam içermeyen denklemler. EGT-07 referans fonksiyon genellemesi yok. EGT-15 ve 21 dağılım yerine özet değerler: aday kod sınırlı. Tarayıcı testi yapılmadı.

@@ -1,0 +1,2 @@
+# V2.19.6.1
+Eski ve yeni panel arşivi geri yükleme, ham kayıttan yeniden normalizasyon, tekrar reddi, eksik ortak alan uyarısı, beş ayrı rubrik alanı ve CSV aktarımı eklendi. 95 sentetik eski şema testi ve 4 ek kontrol, 2 JS sözdizimi kontrolü başarılı. Rubrik N/NA/0/1/2 tasarım önerisidir, geçerliği doğrulanmadı. Modüle özgü tam şema denetimi ve gerçek tarayıcı testi açık. 50 MB arşiv sınırı tasarım kararıdır.

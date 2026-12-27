@@ -1,0 +1,2 @@
+# V2.19.7.2
+Dört görev revize edildi: DEG-16, EGT-06/07/10. Üç kaynak dosyası değişti. Üç Node sözdizimi kontrolü başarılı. Alan sınırları ve maliyet eşitliği Python ile kontrol edildi. Ortak eğilim kodu davranış testi, tarayıcı, program adayları, ilke matrisi ve uzman onayı açık. Eski ilişkiler matrisi korunmuştur, güncel kanıt olarak kullanılmamalıdır. DEG-16 nominal 44 m² referansı gerçek değer değildir; eski hata alanları nominal farkı ifade eder. Öğretmen açıklamaları erişilebilir.

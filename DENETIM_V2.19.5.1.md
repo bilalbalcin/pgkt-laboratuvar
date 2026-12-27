@@ -1,0 +1,3 @@
+# V2.19.5.1
+BTG-04: 2 yüzde puanlık ortak sınıflar, son sınıf %40 ve üzeri. MBA-14: 20 bağımsız dijital deney, ham sayımlar, ortalama ve aralık; grafik ilk deneyi gösterir. SDL-03: iki zar büyüklüğü ve torba için 20 tekrar, ayrı torba tahmini ve geri bildirim önkoşulları.
+Üç JavaScript sözdizimi kontrolü başarılı. Python ile 1001 histogram sınır girdisi ve iki teorik olasılık kontrol edildi; bunlar tarayıcı veya JS işlev testi değildir. 20 tekrar ve sınıf genişliği tasarım kararıdır. Öğretmen paneli, kaynak matrisi, bağımsız uzman ve gerçek tarayıcı testleri açık. Ortak SDB kodu nedeniyle dokuz görev yeniden test edilmeli.

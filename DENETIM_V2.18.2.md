@@ -1,0 +1,3 @@
+# V2.18.2 kaynak denetimi
+
+2026 Ortaöğretim Matematik Dersi Öğretim Programı (yerel PDF) ve 17 gerçek HTML görev metni karşılaştırıldı. PDF sayfaları 1 tabanlıdır. 17 görevde mevcut kodlar kaynakta bulundu (13 farklı çıktı). 15 kısmi, 2 dolaylı eşleşme önerisi; süreç harfleri analitik adaydır, tam çıktı kapsamı veya uzman onayı değildir. PGKT-020 ve 024 dolaylı. Ders kitabı sayfaları bu çalıştırmada incelenmedi; KR alanları N bırakıldı. Önceki 166 dosyanın 164'ü aynen korundu, CSV ve envanter HTML güncellendi. 95 görev değişmedi. İnsan onayı, tarayıcı testi, SDB ve ilke matrisi açık. GitHub yayını yok.

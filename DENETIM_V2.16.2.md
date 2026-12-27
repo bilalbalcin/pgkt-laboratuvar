@@ -1,0 +1,2 @@
+# V2.16.2 denetimi
+V2.16.1: 142 dosya, CRC başarılı. Üç yeni HTML; envanter ve atlas giriş sayfası güncellendi. 140 eski dosya aynen korundu. 3 Node sözdizimi kontrolü, 5 matematiksel koşul kontrolü başarılı. 85 prototip, 6 aday. Kurgusal veriler ve aşamalı arayüz tasarım tercihidir. OB2 gerçek elektronik tablo değil. Gerçek tarayıcı, resmî alt bileşenler, 2026 çıktı eşleştirmesi, bağımsız uzman, öğretmen paneli ve SDB/ilke matrisi açık. JSON dışa aktarımı kodlandı, tarayıcıda doğrulanmadı. GitHub işlemi yok.

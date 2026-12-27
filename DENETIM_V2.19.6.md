@@ -1,0 +1,2 @@
+# V2.19.6 — Ortak öğretmen paneli
+95 görev kimliği, 6 ek sentetik biçim, 4 ret ve 1 kanonik eşitlik testi başarılı. İki JS sözdizimi kontrolü başarılı. Ham kayıt korunur; eğilim records alanı ayrı gösterilir. Eski paneller korunur. Arşiv dışa aktarılır ancak yeniden içe alma henüz yok. Gerçek öğrenci dosyaları ve tarayıcı testi yapılmadı. 5 MB sınırı ve oturum kodu tasarım kararıdır. Alan varlığı tamamlama veya beceri kanıtı değildir.

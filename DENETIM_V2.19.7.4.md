@@ -1,0 +1,2 @@
+# V2.19.7.4
+217 eski dosya korundu. EK-11 s.122 metin çıkarımından 16 benzersiz gösterge aktarıldı; 144 matris satırında kaynak metni var. SDL-01 için 16 ön karar: 12 düzey 0, 4 düzey 1. Diğer 1685 karar N. Kaynak PDF baytları ve görsel satır kontrolü yok; diğer 173 gösterge metni bekliyor. Kaynak: 24.12.2026 tarihli ortak_metin.pdf, file_00000000c9e49210969a9c9e64ae5c93. Tasarım özeti data.js ve app.js baytlarının sıralı birleşimidir. İnsan onayı boş, tarayıcı testi yok. HTML değiştirilmedi.

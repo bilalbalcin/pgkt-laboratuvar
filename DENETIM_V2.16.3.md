@@ -1,0 +1,3 @@
+# V2.16.3 denetimi
+146 önceki dosyanın 144 tanesi byte düzeyinde korundu; iki giriş sayfası güncellendi. Üç yeni HTML prototipi eklendi. Üç JS sözdizimi kontrolü başarılı. Grafik oranları ve erişim farkı Python ile kontrol edildi. Motif alanı taban 2, yükseklik 2 üzerinden 2; dönme alanı korur.
+Sınırlılıklar: Grafik ve motif görevleri sayısal çıktı üretir; gerçek grafik/motif çizimi henüz yoktur. Kültürel motif kurgusaldır, belgelenmiş kültürel örnek değildir. Resmî alt bileşenler yeniden doğrulanmadı. Tarayıcı, bağımsız uzman, öğretmen paneli ve SDB/ilke matrisi denetimleri açık. Önceki görevler yeniden test edilmedi. GitHub yüklemesi yapılmadı.

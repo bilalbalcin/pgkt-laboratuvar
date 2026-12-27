@@ -1,0 +1,4 @@
+# V2.15.4 denetimi — 27.12.2026
+V2.15.3 arşivi CRC kontrolünden geçti (121 dosya). Dört yeni HTML prototipi ve atlas bağlantıları eklendi. Önceki 120 dosya byte düzeyinde korundu; yalnızca değer atlası giriş sayfası değişti. Yeni görevler: DEG-03, DEG-10, DEG-12, DEG-14. Dört JavaScript node --check kontrolü başarılı. Matematiksel örnekler Python assert ile kontrol edildi; uçtan uca davranış testi değildir.
+Kaynak: https://tymm.meb.gov.tr/beceriler/erdem-deger-eylem-cercevesi (27.12.2026 erişimi). D3.2.3, D3.2.6, D10.1.5, D12.1.5, D12.3.1, D14.1.10 kodları görüldü; görev ilişkileri tasarım önerisidir.
+9 değer HTML prototipi, 11 aday; önceki 62 görev korunuyor. Estetik görevi sonraki aşamaya bırakıldı. Öğretmen cevapları öğrenciye açık; JSON taslak şema, panel uyumu doğrulanmadı. SDB gösterge ve ilke matrisi, 2026 program çıktıları, gerçek tarayıcı, erişilebilirlik ve insan değerlendirmesi açık. Değer gelişimi ölçülmez. GitHub yayını yapılmadı.
