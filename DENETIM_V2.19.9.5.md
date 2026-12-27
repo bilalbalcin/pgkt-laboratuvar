@@ -1,0 +1,2 @@
+# V2.19.9.5 — OKU-06
+Kurgusal 8 acil gereksinim, B kontenjanında öncelik varsayımı. 21 tam sayı planı Node ile hesaplandı; eşit oran x=20, acil açık sıfır koşulunda en küçük fark x=12 (52/76, 24 puan). JS sözdizimi geçti. İki farklı acil açık durumunu kaydetme, tablo, kayıtlı karar seçimi ve JSON karar alanı eklendi. Önceki kayıt alanları korundu ancak trials yapısı değişti. Gerçek tarayıcı, panel uyumu, uzman onayı, OB6 alt bileşen ve kanıt matrisi yeniden denetimi bekliyor. Hak temelli gerekçe fırsatı sınırlı; gerçek mevzuat veya paydaş görüşü yok.

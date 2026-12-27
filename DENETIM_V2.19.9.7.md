@@ -1,0 +1,2 @@
+# V2.19.9.7 — SDL-09
+254 dosyalık kaynak CRC kontrolü başarılı. İki ortak JS dosyası değiştirildi. 500 TL adımında 100 aday, 55 geçerli plan; toplam ve geçerlilik kontrolleri, eşit/oransal açıklık testleri başarılı. Node sözdizimi 2/2. İki farklı geçerli kayıt ve seçilmiş plan gerekçesi dönüt önkoşulu. JSON stages.distribution ek alanı. 500 TL adımı mevcut arayüzden korunmuştur. Gerekçenin niteliği otomatik ölçülmez. Gerçek tarayıcı, diğer sekiz görev regresyonu, panel uyumu, uzman onayı ve eski matris güncellemesi açık. GitHub yüklemesi yok.
